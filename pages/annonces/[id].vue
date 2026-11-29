@@ -160,11 +160,10 @@
 
 <script setup lang="ts">
 import { ref, computed } from 'vue'
-import { useAnnonceStore } from '~/stores/annonces'
 
 const route = useRoute()
 const router = useRouter()
-const annonceStore = useAnnonceStore()
+const { fetchAnnonceById } = useAnnonces()
 const { renderMarkdown } = useMarkdown()
 
 const annonceId = Array.isArray(route.params.id)
@@ -173,7 +172,7 @@ const annonceId = Array.isArray(route.params.id)
 
 const { data: annonce, pending, error } = await useAsyncData(
   `annonce-${annonceId}`,
-  () => annonceStore.fetchAnnonceById(annonceId)
+  () => fetchAnnonceById(annonceId)
 )
 
 const activeTab = ref('description')

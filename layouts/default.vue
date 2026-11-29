@@ -127,8 +127,6 @@
 <script setup lang="ts">
 import { ref, computed, onMounted } from 'vue'
 import { useDisplay } from 'vuetify'
-import { storeToRefs } from 'pinia'
-import { useAnnonceStore } from '~/stores/annonces'
 
 interface DepartementOption {
   title: string
@@ -138,8 +136,7 @@ interface DepartementOption {
 
 const route = useRoute()
 const { mobile } = useDisplay()
-const annonceStore = useAnnonceStore()
-const { annonces, selectedDepartement } = storeToRefs(annonceStore)
+const { annonces, selectedDepartement, filterByDepartement } = useAnnonces()
 
 const drawer = ref(false)
 const isMounted = ref(false)
@@ -176,7 +173,7 @@ const departements = computed<DepartementOption[]>(() => {
 })
 
 const onDepartementChange = (dept: string | null) => {
-  annonceStore.filterByDepartement(dept || 'Tous')
+  filterByDepartement(dept)
 }
 </script>
 

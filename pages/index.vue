@@ -252,9 +252,6 @@
 
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { storeToRefs } from 'pinia'
-import { useAnnonceStore } from '~/stores/annonces'
-import type { Annonce } from '../types/annonce'
 
 useSeoMeta({
   title: 'TCSO, Immobilier Commercial',
@@ -262,8 +259,7 @@ useSeoMeta({
     'Agence immobilière spécialisée dans la transaction de locaux commerciaux, fonds de commerce et droits au bail dans le Sud-Ouest.',
 })
 
-const annonceStore = useAnnonceStore()
-const { favoriteAnnonces, loading, error } = storeToRefs(annonceStore)
+const { favoriteAnnonces, loading, error, fetchAnnonces, getPrimaryImages } = useAnnonces()
 const { renderMarkdown } = useMarkdown()
 
 const recentTransactions = ref([
@@ -285,17 +281,11 @@ const recentTransactions = ref([
 ])
 
 const { pending } = await useAsyncData('home-annonces', async () => {
-  await annonceStore.fetchAnnonces()
+  await fetchAnnonces()
   return true
 })
 
 const isLoading = computed(() => pending.value || loading.value)
-
-const getPrimaryImages = (annonce: Annonce) => {
-  return (annonce.images || []).filter(
-    (media) => String(media.ordre) === '1' && Boolean(media.url)
-  )
-}
 </script>
 
 <style scoped>

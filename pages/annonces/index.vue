@@ -114,9 +114,6 @@
 
 <script setup lang="ts">
 import { computed } from 'vue'
-import { storeToRefs } from 'pinia'
-import { useAnnonceStore } from '~/stores/annonces'
-import type { Annonce } from '../../types/annonce'
 
 useSeoMeta({
   title: 'Nos annonces',
@@ -124,22 +121,15 @@ useSeoMeta({
 })
 
 const router = useRouter()
-const annonceStore = useAnnonceStore()
-const { filteredAnnonces, loading, error } = storeToRefs(annonceStore)
+const { filteredAnnonces, loading, error, fetchAnnonces, getPrimaryImages } = useAnnonces()
 const { renderMarkdown } = useMarkdown()
 
 const { pending } = await useAsyncData('annonces-list', async () => {
-  await annonceStore.fetchAnnonces()
+  await fetchAnnonces()
   return true
 })
 
 const isLoading = computed(() => pending.value || loading.value)
-
-const getPrimaryImages = (annonce: Annonce) => {
-  return (annonce.images || []).filter(
-    (media) => String(media.ordre) === '1' && Boolean(media.url)
-  )
-}
 </script>
 
 <style scoped>

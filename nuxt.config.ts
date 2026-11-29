@@ -42,7 +42,6 @@ export default defineNuxtConfig({
     },
     '@dargmuesli/nuxt-cookie-control',
     'nuxt-vuefire',
-    '@pinia/nuxt',
     'nuxt-gtag',
   ],
 
@@ -57,7 +56,6 @@ export default defineNuxtConfig({
         'firebase/app',
         'firebase/firestore',
         'vuefire',
-        'pinia',
       ],
     },
     server: {
