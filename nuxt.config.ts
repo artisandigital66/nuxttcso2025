@@ -84,6 +84,7 @@ export default defineNuxtConfig({
     id: process.env.NUXT_PUBLIC_GTAG_ID || 'G-MYM02XCJFT',
     config: {
       anonymize_ip: true,
+      debug_mode: true, //a retirer
     },
   },
 

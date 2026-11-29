@@ -40,7 +40,7 @@ export const useAnnonces = () => {
         id: d.id,
       }))
       allLoaded.value = true
-      // console.log("fetchAnnonces depuis composable")
+      console.log("fetchAnnonces depuis composable")
     } catch (err: unknown) {
       error.value =
         err instanceof Error ? err.message : 'Erreur lors du chargement des annonces'
@@ -67,7 +67,7 @@ export const useAnnonces = () => {
       id: snap.id,
     }
     annonces.value.push(annonce)
-    // console.log("fetchAnnoncebyId depuis composable")
+    console.log("fetchAnnoncebyId depuis composable")
     return annonce
   }
 

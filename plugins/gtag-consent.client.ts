@@ -1,16 +1,17 @@
 import { watch } from 'vue'
 
-export default defineNuxtPlugin(() => {
+export default defineNuxtPlugin((nuxtApp) => {
   const { cookiesEnabledIds } = useCookieControl()
   const { initialize } = useGtag()
-
   let initialized = false
 
   watch(
     () => cookiesEnabledIds.value,
     (enabled) => {
       if (!initialized && enabled?.includes('ga')) {
-        initialize()
+        nuxtApp.runWithContext(() => {
+          initialize()
+        })
         initialized = true
       }
     },
