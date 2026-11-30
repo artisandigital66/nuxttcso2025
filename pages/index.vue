@@ -257,6 +257,10 @@ useSeoMeta({
   title: 'TCSO, Immobilier Commercial',
   description:
     'Agence immobilière spécialisée dans la transaction de locaux commerciaux, fonds de commerce et droits au bail dans le Sud-Ouest.',
+  ogTitle: 'TCSO, Immobilier Commercial',
+  ogDescription:
+    'Locaux commerciaux, fonds de commerce et droits au bail dans le Sud-Ouest et partout en France.',
+  ogImage: 'https://res.cloudinary.com/dkhuquewc/image/upload/v1756972964/enseigne-macon2_tp4org.jpg',
 })
 
 const { favoriteAnnonces, loading, error, fetchAnnonces, getPrimaryImages } = useAnnonces()

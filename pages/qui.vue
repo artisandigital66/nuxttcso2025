@@ -91,7 +91,17 @@
   </div>
 </template>
 
-<script setup>
+<script setup lang="ts">
+useSeoMeta({
+  title: 'Qui sommes-nous ?',
+  description:
+    'Découvrez le parcours de Nicolas Ferreol et la méthode TCSO pour la cession de locaux commerciaux, fonds de commerce et droits au bail.',
+  ogTitle: 'Qui sommes-nous ? — TCSO',
+  ogDescription:
+    '20 ans d’expérience en immobilier commercial et finance au service des commerçants, bailleurs et enseignes.',
+  ogImage: 'https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png',
+  twitterCard: 'summary_large_image',
+})
 </script>
 
 <style scoped>

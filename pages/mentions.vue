@@ -52,7 +52,12 @@
   </div>
 </template>
 
-<script setup>
+<script setup lang="ts">
+useSeoMeta({
+  title: 'Mentions légales',
+  description: 'Mentions légales et informations réglementaires du site tcso.fr (TCSO Immobilier Commercial).',
+  robots: 'noindex, follow',
+})
 </script>
 
 <style scoped>

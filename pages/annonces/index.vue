@@ -118,6 +118,9 @@ import { computed } from 'vue'
 useSeoMeta({
   title: 'Nos annonces',
   description: 'Consultez toutes nos offres de locaux commerciaux, fonds de commerce et droits au bail.',
+  ogTitle: 'Nos annonces — TCSO Immobilier Commercial',
+  ogDescription: 'Consultez toutes nos offres de locaux commerciaux, fonds de commerce et droits au bail.',
+  ogImage: 'https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png',
 })
 
 const router = useRouter()

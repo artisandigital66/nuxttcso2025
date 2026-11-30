@@ -77,6 +77,10 @@ useSeoMeta({
   title: 'Contacter TCSO',
   description:
     'Vous souhaitez acheter, vendre ou louer des locaux ou murs commerciaux ? Retrouvez toutes nos informations de contact par email, téléphone ou réseaux sociaux.',
+  ogTitle: 'Contacter TCSO — Immobilier Commercial',
+  ogDescription:
+    'Acheter, vendre ou louer un local commercial : contactez Nicolas Ferreol au 06 85 03 22 66 ou par email.',
+  ogImage: 'https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png',
 })
 </script>
 

@@ -20,6 +20,10 @@ export default defineNuxtConfig({
           name: 'description',
           content: 'Agence Immobilière spécialisée dans la transaction de locaux commerciaux',
         },
+        { property: 'og:site_name', content: 'TCSO' },
+        { property: 'og:locale', content: 'fr_FR' },
+        { property: 'og:type', content: 'website' },
+        { name: 'twitter:card', content: 'summary_large_image' },
       ],
       noscript: [{ textContent: 'JavaScript est requis pour afficher ce site.' }],
     },
@@ -84,7 +88,6 @@ export default defineNuxtConfig({
     id: process.env.NUXT_PUBLIC_GTAG_ID || 'G-MYM02XCJFT',
     config: {
       anonymize_ip: true,
-      debug_mode: true, //a retirer
     },
   },
 

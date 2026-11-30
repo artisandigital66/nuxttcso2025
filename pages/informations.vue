@@ -384,7 +384,17 @@
   </v-row>
 </template>
  
- <script setup>
+<script setup lang="ts">
+useSeoMeta({
+  title: 'Céder son affaire : fonds de commerce, droit au bail',
+  description:
+    'Guide pratique TCSO : différences entre vente de fonds de commerce, cession de droit au bail, cession de parts sociales et bail commercial 3-6-9.',
+  ogTitle: 'Céder son affaire : conseils immobiliers — TCSO',
+  ogDescription:
+    'Fonds de commerce, droit au bail, bail commercial 3-6-9 : les clés juridiques et financières pour réussir votre transaction.',
+  ogImage: 'https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png',
+  twitterCard: 'summary_large_image',
+})
 </script>
  
  <style scoped>

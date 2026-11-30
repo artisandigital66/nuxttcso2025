@@ -174,6 +174,10 @@ const { data: annonce, pending, error } = await useAsyncData(
   `annonce-${annonceId}`,
   () => fetchAnnonceById(annonceId)
 )
+if (import.meta.server && !annonce.value && !error.value) {
+  const event = useRequestEvent()
+  if (event) setResponseStatus(event, 404)
+}
 
 const activeTab = ref('description')
 const showModal = ref(false)
