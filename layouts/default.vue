@@ -194,5 +194,6 @@ const onDepartementChange = (dept: string | null) => {
   background-image: url('/fond-transpa.jpg');
   background-size: contain;
   min-height: calc(100vh - 64px);
+  background-repeat: repeat;
 }
 </style>
