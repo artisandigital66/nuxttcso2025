@@ -25,16 +25,14 @@
       v-html="renderMarkdown(annonce.description, 200)"
     />
 
-    <v-row v-if="primaryImages.length" class="mt-1">
+    <v-row v-if="primaryImages.length" justify="center" class="mt-1">
       <template v-for="(media, index) in primaryImages" :key="media.url + index">
         <v-col cols="12" sm="6" md="4">
           <v-img
             :src="media.url"
             :alt="media.titre || annonce.titre"
-            height="300"
-            cover
+            max-height="300"
             rounded="lg"
-            justify-center
           />
         </v-col>
       </template>

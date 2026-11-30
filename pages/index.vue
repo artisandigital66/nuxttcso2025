@@ -97,7 +97,7 @@
             src="https://www.youtube.com/embed/bieUNSr8GsA?si=ygrqSE0LacGO_b2e"
             title="Présentation TCSO video"
             frameborder="0"
-            allow="autoplay, accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allow="autoplay; accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             referrerpolicy="strict-origin-when-cross-origin"
             allowfullscreen
           />
@@ -124,12 +124,11 @@
         </v-alert>
       </div>
 
-<div v-else-if="favoriteAnnonces.length" class="w-100">
+      <div v-else-if="favoriteAnnonces.length" class="w-100">
         <v-row>
           <template v-for="annonce in favoriteAnnonces" :key="annonce.id">
             <v-col
               cols="12"
-              sm="6"
               md="8"
               class="justify-center mx-auto"
             >
@@ -248,7 +247,7 @@ const isLoading = computed(() => pending.value || loading.value)
 </script>
 
 <style scoped>
-.container {
+.containerx {
   padding: 20px;
 }
 .transpa {

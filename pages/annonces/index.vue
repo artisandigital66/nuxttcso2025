@@ -31,7 +31,7 @@
     <template v-else-if="filteredAnnonces.length">
       <v-row justify="center">
         <template v-for="annonce in filteredAnnonces" :key="annonce.id">
-          <v-col cols="12" md="8" sm="6" class="justify-center mx-auto">
+          <v-col cols="12" md="8">
             <AnnonceCard :annonce="annonce" :elevation="4"/>
           </v-col>
         </template>
