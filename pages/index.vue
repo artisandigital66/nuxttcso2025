@@ -124,63 +124,18 @@
         </v-alert>
       </div>
 
-      <div v-else-if="favoriteAnnonces.length">
+<div v-else-if="favoriteAnnonces.length" class="w-100">
         <v-row>
-          <v-col
-            v-for="annonce in favoriteAnnonces"
-            :key="annonce.id"
-            cols="12"
-            sm="6"
-            md="8"
-            class="justify-center mx-auto"
-          >
-            <v-card class="justify-space-around px-3" elevation="4">
-              <v-row>
-                <v-col cols="3">
-                  <v-img
-                    alt="TCSO logo"
-                    width="30%"
-                    class="mx-auto my-2 pa-5"
-                    src="https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png"
-                  />
-                </v-col>
-                <v-col cols="8">
-                  <h2 class="headline ml-3">{{ annonce.titre || 'Annonce' }}</h2>
-                  <h3 class="mb-3 ml-3">{{ annonce.soustitre }}</h3>
-                </v-col>
-                <v-card-text
-                  class="markdown-content"
-                  v-html="renderMarkdown(annonce.description, 200)"
-                />
-              </v-row>
-
-              <v-row v-if="getPrimaryImages(annonce).length" class="mx-auto justify-center">
-                <v-col
-                  v-for="(media, index) in getPrimaryImages(annonce)"
-                  :key="media.url + index"
-                  cols="12"
-                  md="4"
-                >
-                  <v-img
-                    :src="media.url"
-                    :alt="media.titre || annonce.titre"
-                    cover
-                  />
-                </v-col>
-              </v-row>
-
-              <v-row>
-                <v-btn
-                  :to="`/annonces/${annonce.id}`"
-                  color="primary"
-                  variant="outlined"
-                  class="mx-auto mt-3 mb-5"
-                >
-                  Voir les détails
-                </v-btn>
-              </v-row>
-            </v-card>
-          </v-col>
+          <template v-for="annonce in favoriteAnnonces" :key="annonce.id">
+            <v-col
+              cols="12"
+              sm="6"
+              md="8"
+              class="justify-center mx-auto"
+            >
+              <AnnonceCard :annonce="annonce" :elevation="4" />
+            </v-col>
+          </template>
         </v-row>
       </div>
 
@@ -263,8 +218,8 @@ useSeoMeta({
   ogImage: 'https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png',
 })
 
-const { favoriteAnnonces, loading, error, fetchAnnonces, getPrimaryImages } = useAnnonces()
-const { renderMarkdown } = useMarkdown()
+const { favoriteAnnonces, loading, error, fetchAnnonces } = useAnnonces()
+// const { renderMarkdown } = useMarkdown()
 
 const recentTransactions = ref([
   {
