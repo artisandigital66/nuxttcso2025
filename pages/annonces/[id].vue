@@ -145,16 +145,9 @@
       </v-col>
     </v-row>
 
-    <v-row class="justify-center">
-      <v-btn
-        variant="outlined"
-        class="mx-auto mt-10 mb-4"
-        color="primary"
-        @click="router.back()"
-      >
-        Retour aux annonces
-      </v-btn>
-    </v-row>
+    <v-row justify="center">
+  <BackButton label="Retour aux annonces" fallback="/annonces" />
+</v-row>
   </div>
 </template>
 
@@ -162,7 +155,6 @@
 import { ref, computed } from 'vue'
 
 const route = useRoute()
-const router = useRouter()
 const { fetchAnnonceById } = useAnnonces()
 const { renderMarkdown } = useMarkdown()
 

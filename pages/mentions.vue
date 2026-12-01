@@ -44,11 +44,9 @@
       </v-col>
     </v-row>
 
-    <v-row class="mb-5">
-      <v-btn variant ="outlined" class="mx-auto mb-4" color="primary" aria-label="Retour" @click="$router.back()"
-        >Retour</v-btn
-      >
-    </v-row>
+    <v-row justify="center" class="mb-5">
+  <BackButton />
+</v-row>
   </div>
 </template>
 

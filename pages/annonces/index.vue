@@ -48,16 +48,9 @@
       </v-row>
     </template>
 
-    <v-row justify="center" class="mt-8 mb-4">
-      <v-btn
-        variant="outlined"
-        color="primary"
-        aria-label="Retour"
-        @click="router.back()"
-      >
-        Retour
-      </v-btn>
-    </v-row>
+    <v-row justify="center" class="mt-6 mb-4">
+  <BackButton />
+</v-row>
   </v-container>
 </template>
 
@@ -72,13 +65,10 @@ useSeoMeta({
   ogImage: 'https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png',
 })
 
-const router = useRouter()
 const { filteredAnnonces, loading, error, fetchAnnonces } = useAnnonces()
-
 const { pending } = await useAsyncData('annonces-list', async () => {
   await fetchAnnonces()
   return true
 })
-
 const isLoading = computed(() => pending.value || loading.value)
 </script>

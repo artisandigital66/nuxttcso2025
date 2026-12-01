@@ -247,7 +247,7 @@ const isLoading = computed(() => pending.value || loading.value)
 </script>
 
 <style scoped>
-.containerx {
+.container {
   padding: 20px;
 }
 .transpa {

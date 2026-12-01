@@ -379,9 +379,9 @@
   </v-row>
 </v-card>
   <v-divider></v-divider>
-  <v-row>
-    <v-btn variant ="outlined" class="mx-auto mt-10 mb-4" color="primary" aria-label="retour" @click="$router.back()">Retour</v-btn>
-  </v-row>
+  <v-row justify="center" class="mt-6">
+  <BackButton />
+</v-row>
 </template>
  
 <script setup lang="ts">

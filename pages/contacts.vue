@@ -55,16 +55,9 @@
           </h2>
         </div>
 
-        <div>
-          <v-btn
-            variant="outlined"
-            class="mx-auto mt-10 mb-4"
-            color="primary"
-            @click="router.back()"
-          >
-            Retour
-          </v-btn>
-        </div>
+        <v-row justify="center">
+          <BackButton />
+        </v-row>
       </v-col>
     </v-row>
   </div>

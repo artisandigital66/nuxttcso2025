@@ -61,7 +61,7 @@ const props = withDefaults(
     elevation?: number | string
   }>(),
   {
-    elevation: 3,
+    elevation: 4,
   }
 )
 
