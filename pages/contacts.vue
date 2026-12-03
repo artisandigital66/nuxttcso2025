@@ -14,14 +14,17 @@
         <div>
           <h2>
             <v-icon color="primary">mdi-phone</v-icon>
-            <span class="ml-3">06.85.03.22.66</span>
+            <a href="tel:+33685032266" class="contact-link">
+              <span class="ml-3">06.85.03.22.66</span>
+            </a>
           </h2>
         </div>
-
         <div>
           <h2>
             <v-icon color="primary">mdi-email</v-icon>
-            <span class="ml-3">nicolas@tcso.fr</span>
+            <a href="mailto:nicolas@tcso.fr" class="contact-link">
+              <span class="ml-3">nicolas@tcso.fr</span>
+            </a>
           </h2>
         </div>
 
@@ -64,7 +67,6 @@
 </template>
 
 <script setup lang="ts">
-const router = useRouter()
 
 useSeoMeta({
   title: 'Contacter TCSO',
@@ -81,5 +83,8 @@ useSeoMeta({
 .contact-link {
   text-decoration: none;
   color: black;
+}
+.contact-link:hover {
+  text-decoration: underline;
 }
 </style>

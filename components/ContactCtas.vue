@@ -5,7 +5,7 @@
     color="primary"
     variant="tonal"
     prepend-icon="mdi-email"
-    aria-label="Envoyer un email à nico@tcso.fr"
+    aria-label="Envoyer un email à nicolas@tcso.fr"
   >
     nicolas@tcso.fr
   </v-btn>
@@ -13,7 +13,7 @@
   <v-btn
     size="small"
     href="tel:+33685032266"
-    color="primary"
+    color="secondary"
     variant="flat"
     prepend-icon="mdi-phone"
     aria-label="Appeler le 06 85 03 22 66"

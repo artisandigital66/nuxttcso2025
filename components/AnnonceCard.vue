@@ -72,12 +72,12 @@ const { renderMarkdown } = useMarkdown()
 
 const primaryImages = computed(() => getPrimaryImages(props.annonce))
 
-const mailtoHref = computed(() => {
-  const subject = encodeURIComponent(
-    `Demande d'information : ${props.annonce.titre || 'Annonce TCSO'}`
-  )
-  return `mailto:nico@tcso.fr?subject=${subject}`
-})
+// const mailtoHref = computed(() => {
+//   const subject = encodeURIComponent(
+//     `Demande d'information : ${props.annonce.titre || 'Annonce TCSO'}`
+//   )
+//   return `mailto:nico@tcso.fr?subject=${subject}`
+// })
 </script>
 
 <style scoped>

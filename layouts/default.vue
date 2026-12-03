@@ -109,8 +109,17 @@
       </div>
 
       <div class="px-4 py-3 bg-surface-variant text-center w-100 transpa">
-        <div>Nicolas : 06 85 03 22 66</div>
-        <div>nicolas@tcso.fr</div>
+        <div>
+          Nicolas :
+          <a href="tel:+33685032266" class="text-decoration-none text-inherit">
+            06 85 03 22 66
+          </a>
+        </div>
+        <div>
+          <a href="mailto:nicolas@tcso.fr" class="text-decoration-none text-inherit">
+            nicolas@tcso.fr
+          </a>
+        </div>
 
         <div class="d-flex justify-center flex-wrap gap-2 my-2">
           <v-btn to="/" size="x-small" variant="text">Accueil</v-btn>
