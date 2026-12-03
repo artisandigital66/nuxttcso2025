@@ -8,6 +8,13 @@ interface FirestoreListResponse {
   nextPageToken?: string
 }
 
+interface SitemapEntry {
+  loc: string
+  lastmod?: string
+  changefreq: string
+  priority: string
+}
+
 const escapeXml = (str: string) =>
   str
     .replace(/&/g, '&amp;')
@@ -19,7 +26,7 @@ const escapeXml = (str: string) =>
 export default defineEventHandler(async (event) => {
   const siteUrl = (process.env.NUXT_PUBLIC_SITE_URL || 'https://www.tcso.fr').replace(/\/+$/, '')
 
-  const staticRoutes = [
+  const staticRoutes: SitemapEntry[] = [
     { loc: '/', changefreq: 'weekly', priority: '1.0' },
     { loc: '/annonces', changefreq: 'daily', priority: '0.9' },
     { loc: '/informations', changefreq: 'monthly', priority: '0.7' },
@@ -27,7 +34,7 @@ export default defineEventHandler(async (event) => {
     { loc: '/contacts', changefreq: 'monthly', priority: '0.6' },
   ]
 
-  const annonceUrls: { loc: string; lastmod?: string; changefreq: string; priority: string }[] = []
+  const annonceUrls: SitemapEntry[] = []
 
   try {
     const config = useRuntimeConfig()

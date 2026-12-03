@@ -17,6 +17,9 @@
           <h2 class="mb-3 ml-3">{{ annonce?.soustitre }}</h2>
         </v-col>
       </v-row>
+      <v-card-actions v-if="annonce" class="justify-center flex-wrap ga-2 pb-4">
+        <ContactCtas :subject="annonce.titre" />
+      </v-card-actions>
     </v-card>
 
     <!-- Chargement -->
@@ -138,6 +141,10 @@
         Aucune annonce trouvée pour l'ID {{ annonceId }}
       </v-alert>
     </div>
+
+    <v-row v-if="annonce" justify="center" class="my-4 ga-2">
+      <ContactCtas :subject="annonce.titre" />
+    </v-row>
 
     <v-row class="justify-center py-5">
       <v-col cols="12" sm="8">

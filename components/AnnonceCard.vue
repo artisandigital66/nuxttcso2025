@@ -38,7 +38,7 @@
       </template>
     </v-row>
 
-    <v-card-actions class="justify-center pt-4">
+    <v-card-actions class="justify-center flex-wrap ga-2 pt-4">
       <v-btn
         :to="`/annonces/${annonce.id}`"
         color="primary"
@@ -47,6 +47,8 @@
       >
         Voir les détails
       </v-btn>
+
+      <ContactCtas :subject="annonce.titre" />
     </v-card-actions>
   </v-card>
 </template>
@@ -69,6 +71,13 @@ const { getPrimaryImages } = useAnnonces()
 const { renderMarkdown } = useMarkdown()
 
 const primaryImages = computed(() => getPrimaryImages(props.annonce))
+
+const mailtoHref = computed(() => {
+  const subject = encodeURIComponent(
+    `Demande d'information : ${props.annonce.titre || 'Annonce TCSO'}`
+  )
+  return `mailto:nico@tcso.fr?subject=${subject}`
+})
 </script>
 
 <style scoped>

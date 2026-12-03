@@ -1,0 +1,37 @@
+<template>
+  <v-btn
+    size="small"
+    :href="mailtoHref"
+    color="primary"
+    variant="tonal"
+    prepend-icon="mdi-email"
+    aria-label="Envoyer un email à nico@tcso.fr"
+  >
+    nicolas@tcso.fr
+  </v-btn>
+
+  <v-btn
+    size="small"
+    href="tel:+33685032266"
+    color="primary"
+    variant="flat"
+    prepend-icon="mdi-phone"
+    aria-label="Appeler le 06 85 03 22 66"
+  >
+    06 85 03 22 66
+  </v-btn>
+</template>
+
+<script setup lang="ts">
+import { computed } from 'vue'
+
+const props = defineProps<{
+  subject?: string
+}>()
+
+const mailtoHref = computed(() => {
+  const title = props.subject || 'Annonce TCSO'
+  const encodedSubject = encodeURIComponent(`Demande d'information : ${title}`)
+  return `mailto:nicolas@tcso.fr?subject=${encodedSubject}`
+})
+</script>
