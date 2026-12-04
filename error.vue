@@ -3,13 +3,7 @@
     <v-main class="d-flex align-center justify-center bg-grey-lighten-4">
       <v-container class="text-center py-12" style="max-width: 600px;">
         <v-card elevation="4" class="pa-8">
-          <v-img
-            alt="TCSO logo"
-            max-width="110"
-            class="mx-auto mb-4"
-            src="https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png"
-          />
-
+          <TcsoLogo max-width="110" class="mb-4" />
           <h1 class="text-h3 font-weight-bold text-primary mb-2">
             {{ error?.statusCode || 404 }}
           </h1>

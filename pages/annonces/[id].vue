@@ -5,12 +5,7 @@
     <v-card elevation="6" class="mb-5">
       <v-row>
         <v-col cols="3">
-          <v-img
-            alt="TCSO logo"
-            width="30%"
-            class="mx-auto my-2 pa-5"
-            src="https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png"
-          />
+          <TcsoLogo width="30%" class="my-2 pa-5" />
         </v-col>
         <v-col cols="8">
           <h1 class="headline ml-3">{{ annonce?.titre || 'Chargement...' }}</h1>
@@ -206,9 +201,7 @@ useSeoMeta({
   ogTitle: () => (annonce.value?.titre ? `${annonce.value.titre} — TCSO` : 'TCSO'),
   description: () => annonce.value?.soustitre || 'Local commercial proposé par TCSO',
   ogDescription: () => annonce.value?.soustitre || 'Local commercial proposé par TCSO',
-  ogImage: () =>
-    uniqueImages.value[0]?.url ||
-    'https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png',
+  ogImage: TCSO_LOGO_URL,
 })
 </script>
 
@@ -218,32 +211,5 @@ useSeoMeta({
 }
 .cursor-pointer {
   cursor: pointer;
-}
-.markdown-content :deep(h1) {
-  font-size: 1.5rem;
-  font-weight: bold;
-  margin-bottom: 0.5rem;
-}
-.markdown-content :deep(h2) {
-  font-size: 1.25rem;
-  font-weight: bold;
-  margin-bottom: 0.5rem;
-}
-.markdown-content :deep(p) {
-  margin-bottom: 1rem;
-}
-.markdown-content :deep(ul) {
-  list-style-type: disc;
-  margin-left: 1.5rem;
-  margin-bottom: 1rem;
-}
-.markdown-content :deep(li) {
-  margin-bottom: 0.5rem;
-}
-.markdown-content :deep(strong) {
-  font-weight: bold;
-}
-.markdown-content :deep(em) {
-  font-style: italic;
 }
 </style>

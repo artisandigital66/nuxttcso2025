@@ -97,7 +97,7 @@ useSeoMeta({
   ogTitle: 'Qui sommes-nous ? — TCSO',
   ogDescription:
     '20 ans d’expérience en immobilier commercial et finance au service des commerçants, bailleurs et enseignes.',
-  ogImage: 'https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png',
+  ogImage: TCSO_LOGO_URL,
   twitterCard: 'summary_large_image',
 })
 </script>

@@ -62,7 +62,7 @@ useSeoMeta({
   description: 'Consultez toutes nos offres de locaux commerciaux, fonds de commerce et droits au bail.',
   ogTitle: 'Nos annonces — TCSO Immobilier Commercial',
   ogDescription: 'Consultez toutes nos offres de locaux commerciaux, fonds de commerce et droits au bail.',
-  ogImage: 'https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png',
+  ogImage: TCSO_LOGO_URL,
 })
 
 const { filteredAnnonces, loading, error, fetchAnnonces } = useAnnonces()

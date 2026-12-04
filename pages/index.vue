@@ -7,12 +7,7 @@
           TRANSACTION & CONSEIL <br />
           SUD OUEST
         </h1>
-        <v-img
-          alt="TCSO logo"
-          width="50%"
-          class="mx-auto mb-5"
-          src="https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png"
-        />
+        <TcsoLogo width="50%" class="mb-5" />
         <h2 class="my-3 subtitle-2">Immobilier Commercial</h2>
         <v-btn variant="outlined" to="/annonces" size="small" aria-label="Nos annonces" color="primary">
           Toutes nos annonces
@@ -34,12 +29,7 @@
             TRANSACTION & CONSEIL <br />
             SUD OUEST
           </h1>
-          <v-img
-            alt="TCSO logo"
-            width="30%"
-            class="mx-auto"
-            src="https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png"
-          />
+          <TcsoLogo width="30%" />
           <h2 class="my-3 headline">Immobilier Commercial</h2>
           <v-btn variant="outlined" to="/annonces" size="small" aria-label="Nos annonces" color="primary">
             Toutes nos annonces
@@ -151,12 +141,7 @@
           <v-row class="mx-auto">
             <v-col cols="12" md="8" class="mx-auto text-center">
               <h3 class="mx-auto headline mt-3">PRESENTATION ET SERVICES</h3>
-              <v-img
-                alt="TCSO logo"
-                width="10%"
-                class="mx-auto mt-5 pa-5"
-                src="https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png"
-              />
+              <TcsoLogo width="10%" class="mt-5 pa-5" />
               <h5 class="mx-auto title mt-10">
                 Vendez votre affaire, 1 objectif plusieurs possibilités
               </h5>
@@ -214,7 +199,7 @@ useSeoMeta({
   ogTitle: 'TCSO, Immobilier Commercial',
   ogDescription:
     'TCSO vous propose des Locaux commerciaux, fonds de commerce et droits au bail dans le Sud-Ouest et partout en France.',
-  ogImage: 'https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png',
+  ogImage: TCSO_LOGO_URL,
 })
 
 const { favoriteAnnonces, loading, error, fetchAnnonces } = useAnnonces()
@@ -278,37 +263,5 @@ const isLoading = computed(() => pending.value || loading.value)
 .v-btn {
   text-transform: none;
   font-weight: 500;
-}
-.markdown-content :deep(h1) {
-  font-size: 1.5rem;
-  font-weight: bold;
-  margin-bottom: 0.5rem;
-}
-.markdown-content :deep(h2) {
-  font-size: 1.25rem;
-  font-weight: bold;
-  margin-bottom: 0.5rem;
-}
-.markdown-content :deep(h3) {
-  font-size: 1.1rem;
-  font-weight: bold;
-  margin-bottom: 0.5rem;
-}
-.markdown-content :deep(p) {
-  margin-bottom: 1rem;
-}
-.markdown-content :deep(ul) {
-  list-style-type: disc;
-  margin-left: 1.5rem;
-  margin-bottom: 1rem;
-}
-.markdown-content :deep(li) {
-  margin-bottom: 0.5rem;
-}
-.markdown-content :deep(strong) {
-  font-weight: bold;
-}
-.markdown-content :deep(em) {
-  font-style: italic;
 }
 </style>

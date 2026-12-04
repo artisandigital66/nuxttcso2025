@@ -2,12 +2,7 @@
   <v-card :elevation="elevation" class="pa-4 mb-2">
     <v-row align="center">
       <v-col cols="12" sm="3" class="text-center">
-        <v-img
-          alt="TCSO logo"
-          max-width="90"
-          class="mx-auto"
-          src="https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png"
-        />
+        <TcsoLogo max-width="90" />
       </v-col>
       <v-col cols="12" sm="9">
         <h2 class="text-h6 font-weight-bold">
@@ -79,38 +74,3 @@ const primaryImages = computed(() => getPrimaryImages(props.annonce))
 //   return `mailto:nico@tcso.fr?subject=${subject}`
 // })
 </script>
-
-<style scoped>
-.markdown-content :deep(h1) {
-  font-size: 1.4rem;
-  font-weight: bold;
-  margin-bottom: 0.5rem;
-}
-.markdown-content :deep(h2) {
-  font-size: 1.2rem;
-  font-weight: bold;
-  margin-bottom: 0.5rem;
-}
-.markdown-content :deep(h3) {
-  font-size: 1.1rem;
-  font-weight: bold;
-  margin-bottom: 0.5rem;
-}
-.markdown-content :deep(p) {
-  margin-bottom: 0.75rem;
-}
-.markdown-content :deep(ul) {
-  list-style-type: disc;
-  margin-left: 1.5rem;
-  margin-bottom: 0.75rem;
-}
-.markdown-content :deep(li) {
-  margin-bottom: 0.4rem;
-}
-.markdown-content :deep(strong) {
-  font-weight: bold;
-}
-.markdown-content :deep(em) {
-  font-style: italic;
-}
-</style>

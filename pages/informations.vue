@@ -392,7 +392,7 @@ useSeoMeta({
   ogTitle: 'Céder son affaire : conseils immobiliers — TCSO',
   ogDescription:
     'Fonds de commerce, droit au bail, bail commercial 3-6-9 : les clés juridiques et financières pour réussir votre transaction.',
-  ogImage: 'https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png',
+  ogImage: TCSO_LOGO_URL,
   twitterCard: 'summary_large_image',
 })
 </script>

@@ -75,7 +75,7 @@ useSeoMeta({
   ogTitle: 'Contacter TCSO — Immobilier Commercial',
   ogDescription:
     'Acheter, vendre ou louer un local commercial : contactez Nicolas Ferreol au 06 85 03 22 66 ou par email.',
-  ogImage: 'https://res.cloudinary.com/dkhuquewc/image/upload/v1755157410/tcso-600_cmuznd.png',
+  ogImage: TCSO_LOGO_URL
 })
 </script>
 
