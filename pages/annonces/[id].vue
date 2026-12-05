@@ -14,6 +14,7 @@
       </v-row>
       <v-card-actions v-if="annonce" class="justify-center flex-wrap ga-2 pb-4">
         <ContactCtas :subject="annonce.titre" />
+        <ShareButton :title="annonce.titre" :text="annonce.soustitre" />
       </v-card-actions>
     </v-card>
 

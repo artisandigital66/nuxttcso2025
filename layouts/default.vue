@@ -200,7 +200,7 @@ const onDepartementChange = (dept: string | null) => {
 }
 
 .page-bg {
-  background-image: url('/fond-transpa.jpg');
+  background-image: url('/bg-noel.jpg');
   background-size: contain;
   min-height: calc(100vh - 64px);
   background-repeat: repeat;
