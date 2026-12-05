@@ -27,6 +27,8 @@ const props = withDefaults(
   }
 )
 
+const { gtag } = useGtag()
+
 const copied = ref(false)
 let resetTimer: ReturnType<typeof setTimeout> | null = null
 
@@ -36,6 +38,14 @@ const markCopied = () => {
   resetTimer = setTimeout(() => {
     copied.value = false
   }, 2500)
+}
+
+const trackShare = (method: 'native_share' | 'clipboard') => {
+  gtag('event', 'share', {
+    method,
+    content_type: 'annonce',
+    content_id: props.title || 'Annonce TCSO',
+  })
 }
 
 const handleShare = async () => {
@@ -48,6 +58,7 @@ const handleShare = async () => {
         text: props.text || undefined,
         url,
       })
+      trackShare('native_share')
       return
     } catch (err: unknown) {
       if (err instanceof Error && err.name === 'AbortError') return
@@ -57,6 +68,7 @@ const handleShare = async () => {
   if (navigator.clipboard?.writeText) {
     try {
       await navigator.clipboard.writeText(url)
+      trackShare('clipboard')
       markCopied()
     } catch (err) {
       console.error('Impossible de copier le lien :', err)
